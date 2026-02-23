@@ -1,0 +1,16 @@
+body {background: orange}
+
+.container {max-width: 500px;
+margin: 0 auto;
+background: gold;
+padding: 40px;}
+
+.kung-img {width: 100%;
+height: auto;}
+
+h1 {font-size: 2vw}
+
+p  {font-size: 1vw}
+
+.tigress {display: none;}
+.monkey  {display: none;}
